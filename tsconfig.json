@@ -8,14 +8,14 @@
     // File Layout
     "rootDir": "src",
     "outDir": "dist/",
-
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "nodenext",
+    "module": "esnext",
     "target": "esnext",
     // For nodejs:
     // "lib": ["esnext"],
-    "types": ["node"],
+    "moduleResolution": "bundler",
+    "types": ["node", "vitest/globals"],
     // and npm install -D @types/node
 
     // Other Outputs

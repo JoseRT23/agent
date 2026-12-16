@@ -2,3 +2,6 @@ node_modules
 .env
 Modelfile
 package-lock.json
+config/
+docs/
+.deepeval
